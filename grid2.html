@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- ligne 1 -->
+  <div class="row g-2 d-flex ">
+    <div class="col-4 col-sm-6">
+        <div class=" bg-primary py-4 ">block 1</div>
+    </div>
+    <div class="col col-sm-6">
+        <div class=" bg-info py-4 ">block 2</div>
+    </div>
+  </div>
+  <!-- fin ligne 1 -->
+
+
+ <!-- lignes 2 et 3 -->
+  <div class="row g-2 mt-2 " style="height: 200px;">
+
+      <div class="row g-2" style="height: 200px ">
+                <!-- colonne gauche -->
+            <div class="col-6 d-flex flex-column gap-2">
+                <div class="col bg-info" style="height: 50%;">block 3</div>
+                <div class="col d-flex gap-2" style="height: 50%;">
+                    <div class="bg-primary d-block d-sm-none " style="width: 50%;">block 4</div>
+                    <div class="bg-info " style="width: 50%;">block 5</div>
+                </div>
+            </div>
+            <!-- fin colonne gauche -->
+
+            <!-- colonne milieu -->
+            <div class="col-6 d-flex flex-column gap-2">
+                <div class="bg-primary flex-grow-1">block 6</div>
+            </div>
+            <!-- fin colonne milieu -->
+      </div>
+
+
+      <!-- colonne droite -->
+      <div class="col-4  d-flex flex-column flex-fill gap-2">
+          <div class="bg-info " style="height: 100px;">block 7</div>
+          <div class="bg-primary" style="height: 100px;">block 8</div>
+          <div class="bg-info d-none d-sm-block" style="height: 100px;">block 9</div>
+      </div>
+      <!-- fin colonne droite -->
+
+  </div>
+<!-- fin lignes 2 et 3 -->
+</div>
+
+</body>
+</html>
